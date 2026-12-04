@@ -29,9 +29,8 @@ I build fast, maintainable web apps with modern frontend frameworks and solid ba
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST%20APIs-4A5568?style=flat)
 
-**Databases**
+**Databases & Tools**
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
-![SSMS](https://img.shields.io/badge/SSMS-A91D22?style=flat&logo=microsoftsqlserver&logoColor=white)
 ![DBeaver](https://img.shields.io/badge/DBeaver-382923?style=flat&logo=dbeaver&logoColor=white)
 
 **Testing**
