@@ -2,7 +2,7 @@
 
 **Full Stack Developer** · 3+ years building production web applications, from first idea to deployment
 
-I build fast, maintainable web apps with modern frontend frameworks and solid backend architecture. I've helped deliver production platforms used by real users at scale, and I care about clean code, high performance and products people genuinely enjoy using.
+I build fast, maintainable web apps with modern frontend frameworks and solid backend architecture. I've helped ship an application with 100,000+ downloads, and I care about clean code, high performance and products people genuinely enjoy using.
 
 ---
 
