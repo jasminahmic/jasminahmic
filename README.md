@@ -57,5 +57,3 @@ I want to join **ambitious teams building products for larger markets**, where I
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/jasminahmic)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ahmic.jasmin@hotmail.com)
-
-Open to full-time roles, freelance projects and collaborations.
