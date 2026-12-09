@@ -1,8 +1,10 @@
 # Hi, I'm Jasmin 👋
 
-**Full Stack Developer** · 3+ years building production web applications, from first idea to deployment
+**Full Stack Developer** with 3+ years of building production web apps, from the first idea to deployment.
 
-I build fast, maintainable web apps with modern frontend frameworks and solid backend architecture. I've helped ship an application with 100,000+ downloads, and I care about clean code, high performance and products people genuinely enjoy using.
+I've helped ship an application with **100,000+ downloads** and contributed to a platform with **5,000+ active users**. I like clean architecture, fast and accessible frontends, and products people actually enjoy using.
+
+📍 Bosnia and Herzegovina (CET) · 💼 **Open to full-time, remote and freelance roles**
 
 ---
 
