@@ -36,20 +36,14 @@ Also: REST API design, Figma, Agile/Scrum, and AI-assisted development.
 
 ---
 
-### 💼 Experience Highlights
+### 💼 What I Bring
 
-- **Production at scale:** contributed to an application with **100,000+ downloads**
-- **Full delivery cycle:** involved in planning, development, testing and deployment
-- **Quality first:** end-to-end testing with Cypress and Playwright, automated through CI/CD pipelines
-- **Performance & UX:** improved load times and user experience across the frontend and backend
-- **Team player:** worked in agile/scrum teams with code reviews and shared ownership
-- **Modern workflow:** use AI-assisted engineering to ship faster without compromising code quality
+- **Real clients & teams:** delivered client sites end to end and worked in team workflows with PRs and code review
+- **End to end:** planning, UI, API, database, testing and deployment
+- **Quality by default:** typed code, automated E2E tests (Playwright, Cypress), CI/CD pipelines and code reviews
+- **Accessibility & performance:** WCAG-checked UIs, responsive images, fast static sites
 
----
-
-### 🎯 What I'm Looking For
-
-I want to join **ambitious teams building products for larger markets**, where I can take ownership, ship real impact and keep growing as an engineer.
+I'm looking to join **ambitious teams building products for larger markets**, where I can own features and ship real impact.
 
 ---
 
